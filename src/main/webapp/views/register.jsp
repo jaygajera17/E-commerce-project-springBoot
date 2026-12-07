@@ -21,23 +21,23 @@
         <form action="newuserregister" method="post">
             <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}"/>
             <div class="form-group">
-                <label for="firstName">User Name</label>
+                <label for="firstName">USER NAME</label>
                 <input type="text" name="username" id="firstName" required placeholder="Your Username*" required class="form-control form-control-lg">
             </div>
             <div class="form-group">
-                <label for="email">Email address</label>
+                <label for="email">EMAIL'S</label>
                 <input type="email" class="form-control form-control-lg" required minlength="6" placeholder="Email*" required name="email" id="email"
                        aria-describedby="emailHelp">
                 <small id="emailHelp" class="form-text text-muted">We'll never share your email with
                     anyone else.</small>
             </div>
             <div class="form-group">
-                <label for="password">Password</label>
+                <label for="password">PASSWORDS</label>
                 <input type="password" class="form-control form-control-lg" required placeholder="Password*" required name="password"
                        id="password">
             </div>
             <div class="form-group">
-                <label for="Address">Address</label>
+                <label for="Address">ADDRESS</label>
                 <textarea class="form-control form-control-lg" rows="3" placeholder="Enter Your Address" name="address"></textarea>
             </div>
 <span style="margin-top: 10px">Already have an account <a class="linkControl" href="/">Login here</a></span> <br><br>
