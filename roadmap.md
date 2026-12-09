@@ -308,3 +308,8 @@ Top priorities right now:
 5. Spring Boot 3 / Java 17 migration plan and spike.
 
 If you want to contribute today, start from these five.
+
+## Contribution
+
+This project is used for learning Java Spring Boot
+and understanding e-commerce application development.
